@@ -370,6 +370,7 @@ class DshChatStrings {
     'pt': 'Tentar novamente',
     'th': 'ลองใหม่',
     'ru': 'Повторить',
+    'es': 'Reintentar',
   });
 
   String get workspaceSaveFailed => _value({
@@ -641,12 +642,6 @@ class DshChatStrings {
         'Model not configured: the current provider has no valid credentials. Sign in or add an API Key and try again.',
     'es':
         'Modelo no configurado: el proveedor actual no tiene credenciales disponibles. Inicia sesión o añade una clave API e inténtalo de nuevo.',
-  });
-
-  String get retry => _value({
-    'zh': '重试',
-    'en': 'Retry',
-    'es': 'Reintentar',
   });
 
   String get openRelatedSettings => _value({
