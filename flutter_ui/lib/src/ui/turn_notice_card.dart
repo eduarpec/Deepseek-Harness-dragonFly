@@ -6,6 +6,7 @@ import '../theme/display_scale.dart';
 import '../theme/dsh_theme.dart';
 import 'design/dsh_transitions.dart';
 import '../theme/dsh_tokens.dart';
+import 'chat_strings.dart';
 
 /// What the screen reports after one recovery action actually ran.
 ///
@@ -472,7 +473,7 @@ class _ExpandedNotice extends StatelessWidget {
               _action(
                 context: context,
                 id: 'retry',
-                label: '重试',
+                label: DshChatStrings.of(context).retry,
                 icon: Icons.refresh_rounded,
                 run: run,
               ),
@@ -480,7 +481,7 @@ class _ExpandedNotice extends StatelessWidget {
               _action(
                 context: context,
                 id: 'settings',
-                label: '打开相关设置',
+                label: DshChatStrings.of(context).openRelatedSettings,
                 icon: Icons.tune_rounded,
                 run: () => open(notice),
               ),
@@ -499,7 +500,7 @@ class _ExpandedNotice extends StatelessWidget {
                         child: CircularProgressIndicator(strokeWidth: 2),
                       )
                     : const Icon(Icons.description_outlined, size: 16),
-                label: const Text('复制诊断'),
+                label: Text(DshChatStrings.of(context).copyDiagnostics),
               ),
           ],
         ),
@@ -527,7 +528,7 @@ class _ExpandedNotice extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 8),
           ),
           icon: const Icon(Icons.copy_rounded, size: 16),
-          label: const Text('复制详情'),
+          label: Text(DshChatStrings.of(context).copyDetails),
         ),
       ),
     ],

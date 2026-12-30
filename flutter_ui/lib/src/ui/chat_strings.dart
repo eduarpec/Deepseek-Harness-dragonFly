@@ -628,4 +628,42 @@ class DshChatStrings {
     'en': 'System & data',
     'es': 'Sistema y datos',
   });
+
+  String get turnFailed => _value({
+    'zh': '本轮未能完成',
+    'en': 'Turn could not be completed',
+    'es': 'No se pudo completar este turno',
+  });
+
+  String get modelNotConfigured => _value({
+    'zh': '模型尚未配置：当前模型提供方没有可用凭据。请登录账号或添加 API Key 后重试。',
+    'en':
+        'Model not configured: the current provider has no valid credentials. Sign in or add an API Key and try again.',
+    'es':
+        'Modelo no configurado: el proveedor actual no tiene credenciales disponibles. Inicia sesión o añade una clave API e inténtalo de nuevo.',
+  });
+
+  String get retry => _value({
+    'zh': '重试',
+    'en': 'Retry',
+    'es': 'Reintentar',
+  });
+
+  String get openRelatedSettings => _value({
+    'zh': '打开相关设置',
+    'en': 'Open settings',
+    'es': 'Abrir ajustes relacionados',
+  });
+
+  String get copyDiagnostics => _value({
+    'zh': '复制诊断',
+    'en': 'Copy diagnostics',
+    'es': 'Copiar diagnóstico',
+  });
+
+  String get copyDetails => _value({
+    'zh': '复制详情',
+    'en': 'Copy details',
+    'es': 'Copiar detalles',
+  });
 }

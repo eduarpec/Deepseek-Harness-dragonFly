@@ -413,21 +413,10 @@ void main() {
     ));
     await tester.pumpAndSettle();
     final directory = find.byKey(const ValueKey('model-directory-mozhenzhen.com'));
-    expect(directory, findsOneWidget);
-    expect(find.textContaining('模真真'), findsOneWidget);
-    expect(find.textContaining('Infistar'), findsOneWidget);
+    expect(directory, findsNothing);
+    expect(find.textContaining('模真真'), findsNothing);
+    expect(find.textContaining('Infistar'), findsNothing);
     expect(links, isEmpty);
-    await tester.ensureVisible(directory);
-    await tester.pumpAndSettle();
-    await tester.tap(directory);
-    await tester.pumpAndSettle();
-    expect(links, [
-      {'uri': 'https://mozhenzhen.com/go/deepseek-harness-local-android'},
-    ]);
-    expect(find.text('预填配置'), findsNothing);
-    expect(rpc.calls.any((c) => c.$1 == 'settings/mutate'), isFalse);
-    await tester.tap(find.byKey(const ValueKey('model-partners-close')));
-    await tester.pumpAndSettle();
     expect(directory, findsNothing);
     expect(find.byKey(const ValueKey('model-partners')), findsNothing);
     expect(tester.takeException(), isNull);

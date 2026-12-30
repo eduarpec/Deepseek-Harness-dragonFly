@@ -724,8 +724,7 @@ class _ProviderSettingsState extends State<_ProviderSettings> {
               if (!snapshot.writable) const ListTile(title: Text('引擎配置为只读')),
             ],
           ),
-          if (snapshot.writable && !_removing)
-            ModelPartnersEntry(service: widget.service, onSaved: _reload),
+          // Promotional partner block disabled.
         ],
       );
     },
