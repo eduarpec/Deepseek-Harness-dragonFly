@@ -482,5 +482,150 @@ class DshChatStrings {
       '连接异常' => 'Ошибка подключения',
       _ => value,
     },
+    'es': switch (value) {
+      '连接中' => 'Conectando',
+      '已连接' => 'Conectado',
+      '正在回复' => 'Respondiendo',
+      '等待确认' => 'Esperando confirmación',
+      '重连中' => 'Reconectando',
+      '连接异常' => 'Error de conexión',
+      _ => value,
+    },
+  });
+
+  String get language => _value({
+    'zh': '语言',
+    'en': 'Language',
+    'de': 'Sprache',
+    'pt': 'Idioma',
+    'th': 'ภาษา',
+    'ru': 'Язык',
+    'es': 'Idioma',
+  });
+
+  String get languageSaveFailed => _value({
+    'zh': '语言保存失败，请重试。',
+    'en': 'Failed to save language. Please try again.',
+    'es': 'No se pudo guardar el idioma. Inténtalo de nuevo.',
+  });
+
+  String get newConversation => _value({
+    'zh': '新的对话',
+    'en': 'New conversation',
+    'es': 'Nueva conversación',
+  });
+
+  String get searchConversations => _value({
+    'zh': '搜索对话',
+    'en': 'Search conversations',
+    'es': 'Buscar conversaciones',
+  });
+
+  String get greetingMorning => _value({
+    'zh': '上午还有什么要处理？',
+    'en': 'What can I help with this morning?',
+    'es': '¿Qué más necesitas hacer esta mañana?',
+  });
+
+  String get currentSessionModel => _value({
+    'zh': '当前会话模型',
+    'en': 'Current session model',
+    'es': 'Modelo de la sesión actual',
+  });
+
+  String get localDevice => _value({
+    'zh': '本机',
+    'en': 'This device',
+    'es': 'Este dispositivo',
+  });
+
+  String get newSession => _value({
+    'zh': '新建会话',
+    'en': 'New session',
+    'es': 'Nueva sesión',
+  });
+
+  String get sessionsLabel => _value({
+    'zh': '会话',
+    'en': 'Sessions',
+    'es': 'Sesiones',
+  });
+
+  String get archivedLabel => _value({
+    'zh': '归档',
+    'en': 'Archived',
+    'es': 'Archivadas',
+  });
+
+  String get justNow => _value({
+    'zh': '刚刚',
+    'en': 'Just now',
+    'es': 'Ahora mismo',
+  });
+
+  String get deepseekAccount => _value({
+    'zh': 'DeepSeek 账号',
+    'en': 'DeepSeek account',
+    'es': 'Cuenta DeepSeek',
+  });
+
+  String get signInAndSettings => _value({
+    'zh': '登录与设置',
+    'en': 'Sign in & settings',
+    'es': 'Iniciar sesión y ajustes',
+  });
+
+  String get settingsLabel => _value({
+    'zh': '设置',
+    'en': 'Settings',
+    'es': 'Ajustes',
+  });
+
+  String get searchSettings => _value({
+    'zh': '搜索设置',
+    'en': 'Search settings',
+    'es': 'Buscar ajustes',
+  });
+
+  String get modelConfig => _value({
+    'zh': '模型配置',
+    'en': 'Model settings',
+    'es': 'Configuración de modelos',
+  });
+
+  String get localProviders => _value({
+    'zh': '本机服务提供商',
+    'en': 'Local providers',
+    'es': 'Proveedores locales',
+  });
+
+  String get enterDeepSeekApiKey => _value({
+    'zh': '填写 DeepSeek API Key',
+    'en': 'Enter DeepSeek API Key',
+    'es': 'Introducir clave API de DeepSeek',
+  });
+
+  String get addProvider => _value({
+    'zh': '添加服务提供商',
+    'en': 'Add provider',
+    'es': 'Añadir proveedor',
+  });
+
+  String get settingsGroupRuntime => _value({
+    'zh': '运行与能力',
+    'en': 'Runtime & capabilities',
+    'es': 'Ejecución y capacidades',
+  });
+
+  String get settingsGroupAppearance => _value({
+    'zh': '显示与个性化',
+    'en': 'Display & personalization',
+    'es': 'Pantalla y personalización',
+  });
+
+  String get settingsGroupSystem => _value({
+    'zh': '系统与数据',
+    'en': 'System & data',
+    'es': 'Sistema y datos',
   });
 }

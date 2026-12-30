@@ -455,17 +455,19 @@ class ModelConfigurationPage extends StatelessWidget {
   Widget build(BuildContext context) => AnimatedBuilder(
     animation: controller ?? const AlwaysStoppedAnimation(0),
     builder: (context, _) => _SettingsDetail(
-      title: '模型配置',
+      title: DshChatStrings.of(context).modelConfig,
       children: [
         if (controller case final chat?) ...[
           _SectionTitle([
-            chat.transport.isFixture ? '当前会话 · 演示模型' : '当前会话模型',
+            chat.transport.isFixture
+                ? '当前会话 · 演示模型'
+                : DshChatStrings.of(context).currentSessionModel,
             if (chat.models.isNotEmpty) '${chat.models.length} 个可选',
           ].join(' · ')),
           _CurrentModel(chat: chat),
           const SizedBox(height: 24),
         ],
-        const _SectionTitle('本机服务提供商'),
+        _SectionTitle(DshChatStrings.of(context).localProviders),
         if (providers case final OfficialKeySettings official
             when official.supportsOfficialProviders)
           _OfficialProviders(
@@ -672,7 +674,7 @@ class _ProviderSettingsState extends State<_ProviderSettings> {
                     color: colors.sendBlue,
                   ),
                   title: Text(
-                    '添加服务提供商',
+                    DshChatStrings.of(context).addProvider,
                     style: TextStyle(
                       color: colors.sendBlue,
                       fontSize: text.body,
@@ -1525,6 +1527,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
     'pt': 'Português',
     'th': 'ไทย',
     'ru': 'Русский',
+    'es': 'Español',
   };
   late final Future<String?> _initial = HostBridge.readLocale();
   String? _current;
@@ -1541,14 +1544,15 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage> {
     if (saved) {
       DshChatLocale.maybeOf(context)?.onLanguageChanged?.call(code);
     } else {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(const SnackBar(content: Text('语言保存失败，请重试。')));
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(DshChatStrings.of(context).languageSaveFailed)),
+      );
     }
   }
 
   @override
   Widget build(BuildContext context) => _SettingsDetail(
-    title: '语言',
+    title: DshChatStrings.of(context).language,
     children: [
       FutureBuilder<String?>(
         future: _initial,

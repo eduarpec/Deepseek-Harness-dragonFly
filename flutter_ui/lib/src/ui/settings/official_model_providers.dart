@@ -98,7 +98,7 @@ class _OfficialProvidersState extends State<_OfficialProviders> {
             ListTile(
               key: const ValueKey('provider-official-key-manage'),
               leading: const Icon(Icons.key_outlined),
-              title: const Text('填写 DeepSeek API Key'),
+              title: Text(DshChatStrings.of(context).enterDeepSeekApiKey),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => _manage(status),
             ),

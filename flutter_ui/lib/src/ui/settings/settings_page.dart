@@ -6,6 +6,7 @@ import '../../model/settings_model.dart';
 import '../../theme/display_scale.dart';
 import '../../theme/dsh_theme.dart';
 import '../../theme/dsh_tokens.dart';
+import '../chat_strings.dart';
 import '../glass_panel.dart';
 import 'settings_background.dart';
 import 'settings_ui.dart';
@@ -242,7 +243,7 @@ class _SettingsPageState extends State<SettingsPage> {
       fontSize: DshTokens.of(context).text.body,
     ),
     decoration: InputDecoration(
-      hintText: '搜索设置',
+      hintText: DshChatStrings.of(context).searchSettings,
       hintStyle: TextStyle(color: colors.inkSoft),
       prefixIcon: Icon(Icons.search_rounded, color: colors.inkSoft),
       suffixIcon: _query.isEmpty

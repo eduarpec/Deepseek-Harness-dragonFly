@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../model/settings_model.dart';
 import '../../theme/dsh_theme.dart';
 import '../../theme/dsh_tokens.dart';
+import '../chat_strings.dart';
 import 'settings_scope.dart';
 import 'settings_home.dart';
 import 'settings_ui.dart';
@@ -74,7 +75,8 @@ class AccountFooter extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        profile?.displayName ?? 'DeepSeek 账号',
+                        profile?.displayName ??
+                            DshChatStrings.of(context).deepseekAccount,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
@@ -87,7 +89,9 @@ class AccountFooter extends StatelessWidget {
                         controller.busy
                             ? '正在处理账号…'
                             : profile == null
-                            ? (controller.isDemo ? '未登录 · 本地预览' : '登录与设置')
+                            ? (controller.isDemo
+                                  ? '未登录 · 本地预览'
+                                  : DshChatStrings.of(context).signInAndSettings)
                             : (controller.isDemo ? '演示资料' : '个人账号'),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,

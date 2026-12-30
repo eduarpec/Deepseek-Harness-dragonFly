@@ -470,11 +470,11 @@ class _SessionDrawerState extends State<SessionDrawer> {
                         _closeSearch();
                         dismissDrawer();
                       },
-                child: const Row(
+                child: Row(
                   children: [
-                    NewSessionPencil(key: ValueKey('new-session-icon')),
-                    SizedBox(width: 12),
-                    Expanded(child: Text('新建会话')),
+                    const NewSessionPencil(key: ValueKey('new-session-icon')),
+                    const SizedBox(width: 12),
+                    Expanded(child: Text(DshChatStrings.of(context).newSession)),
                   ],
                 ),
               ),
