@@ -396,6 +396,7 @@
     <string name="lang_pt">Português</string>
     <string name="lang_th">ไทย</string>
     <string name="lang_ru">Русский</string>
+    <string name="lang_es">Español</string>
     <string name="lang_changed">ภาษามีการเปลี่ยนแปลง</string>
     <string name="ob_lang_label">ภาษา</string>
     <string name="setting_storage">การเข้าถึงไฟล์ทั้งหมด</string>

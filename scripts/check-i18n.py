@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.join(ROOT, "app", "src", "main")
 
 BASE_VALUES = os.path.join(APP, "res", "values")
-LOCALE_DIRS = ["values-de", "values-zh-rCN", "values-zh-rTW", "values-pt-rBR", "values-th", "values-ru"]
+LOCALE_DIRS = ["values-de", "values-zh-rCN", "values-zh-rTW", "values-pt-rBR", "values-th", "values-ru", "values-es"]
 PARTIAL_LOCALE_DIRS = {"values-zh-rTW"}
 
 # CJK ideographs, Kangxi/compat, CJK symbols & punctuation, fullwidth forms.

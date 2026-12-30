@@ -114,6 +114,7 @@
     <string name="lang_pt">Português</string>
     <string name="lang_th">ไทย</string>
     <string name="lang_ru">Русский</string>
+    <string name="lang_es">Español</string>
     <string name="lang_changed">語言已切換</string>
     <string name="ob_lang_label">語言</string>
     <string name="notif_granted">已授權</string>

@@ -16,7 +16,7 @@ object LocaleHelper {
     // v1.4.29（issue #46）：新增葡语（巴西）；v1.5.0-beta：新增泰语
     // v1.7.4：新增俄语（ru）
     const val TRADITIONAL_CHINESE = "zh-TW"
-    val SUPPORTED = listOf("en", "de", "zh", TRADITIONAL_CHINESE, "pt", "th", "ru")
+    val SUPPORTED = listOf("en", "de", "zh", TRADITIONAL_CHINESE, "pt", "th", "ru", "es")
 
     fun get(ctx: Context): String {
         val preferences = prefs(ctx)

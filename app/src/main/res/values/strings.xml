@@ -422,6 +422,7 @@
     <string name="lang_pt">Português</string>
     <string name="lang_th">ไทย</string>
     <string name="lang_ru">Русский</string>
+    <string name="lang_es">Español</string>
     <string name="lang_changed">Language changed</string>
     <string name="ob_lang_label">Language</string>
     <string name="setting_storage">All files access</string>

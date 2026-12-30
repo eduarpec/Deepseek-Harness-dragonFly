@@ -356,6 +356,7 @@ class SettingsActivity : ThemedActivity() {
             "pt" -> getString(R.string.lang_pt)
             "th" -> getString(R.string.lang_th)
             "ru" -> getString(R.string.lang_ru)
+            "es" -> getString(R.string.lang_es)
             else -> getString(R.string.lang_en)
         }
         val langSub = findViewById<TextView>(R.id.appLanguageSub)
